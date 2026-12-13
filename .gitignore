@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+alx_env/
+
+# Environment
+.env
+*.sqlite3
+*.db
+
+# Editor
+.vscode/
